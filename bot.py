@@ -5,7 +5,7 @@ from aiogram.types import Message, CallbackQuery, InlineKeyboardMarkup, InlineKe
 from http.server import BaseHTTPRequestHandler, HTTPServer
 import aiosqlite
 
-BOT_TOKEN = "9125358006:AAHtksMjtBiCUsQ0txoavZ_lHbewAfwHnx4"
+BOT_TOKEN = "9125358006:AAFfKwPoIz0k1MPAda3NIHlxXd6oZFk-1WDA"
 DB = "kitkoin.db"
 logging.basicConfig(level=logging.INFO)
 
