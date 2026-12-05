@@ -587,3 +587,16 @@ async def main():
 
 if __name__ == "__main__":
     asyncio.run(main())
+    # ====== ХАК ДЛЯ RENDER ======
+import os
+from http.server import BaseHTTPRequestHandler, HTTPServer
+
+def run_dummy_server():
+    port = int(os.environ.get("PORT", 8080))
+    server = HTTPServer(('0.0.0.0', port), BaseHTTPRequestHandler)
+    server.serve_forever()
+
+if __name__ == "__main__":
+    import threading
+    threading.Thread(target=run_dummy_server, daemon=True).start()
+    asyncio.run(main())
